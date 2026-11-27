@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mohammad Arham - Resume</title>
+<style>
+  @page { size: Letter; margin: 0.45in 0.6in; }
+
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: #1a1a1a;
+    font-size: 10pt;
+    line-height: 1.32;
+    margin: 0;
+  }
+
+  .header { text-align: center; margin-bottom: 8px; }
+  .name { font-size: 24pt; font-weight: 700; letter-spacing: 0.3px; margin: 0 0 4px; }
+  .role-line { font-size: 10.7pt; color: #2b2b2b; margin: 0 0 4px; }
+  .contact-line { font-size: 9pt; color: #333; margin: 0 0 8px; }
+  .contact-line a { color: #333; text-decoration: none; }
+  .header-rule { border: none; border-top: 2.25px solid #1b4f72; margin: 0 0 11px; }
+
+  h2.section {
+    font-size: 11pt;
+    color: #1b4f72;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    margin: 11px 0 3px;
+    padding: 0;
+  }
+  h2.section + .rule {
+    border: none;
+    border-top: 1.25px solid #1b4f72;
+    margin: 0 0 6px;
+  }
+
+  p.summary { margin: 0; text-align: left; }
+
+  .skills-row { margin: 0 0 3px; }
+  .skills-row .label { font-weight: 700; }
+
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; margin: 2px 0 0; }
+  .job-title { font-weight: 700; font-size: 10.1pt; }
+  .job-dates { font-weight: 700; font-size: 9.8pt; white-space: nowrap; }
+  .job-sub { font-style: italic; color: #444; font-size: 9pt; margin: 0 0 4px; }
+
+  ul.bullets { margin: 0 0 7px; padding-left: 18px; }
+  ul.bullets li { margin: 0 0 3px; }
+  ul.bullets li:last-child { margin-bottom: 0; }
+  ul.bullets b { font-weight: 700; }
+
+  .project { margin-bottom: 6px; }
+  .project:last-child { margin-bottom: 0; }
+  .project-title { font-weight: 700; font-size: 10pt; margin: 0; }
+  .project-tech { font-style: italic; color: #444; font-size: 9pt; margin: 0 0 3px; }
+
+  .edu-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .edu-title { font-weight: 700; }
+  .edu-dates { font-weight: 700; white-space: nowrap; }
+  .edu-sub { color: #444; font-size: 9.3pt; margin: 2px 0 0; }
+
+  .keywords-box {
+    background: #eef2f7;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 9.3pt;
+    color: #222;
+    line-height: 1.5;
+    break-inside: avoid;
+  }
+
+  h2.section, h2.section + .rule, .project, .job-head, .job-sub {
+    break-inside: avoid;
+  }
+</style>
+</head>
+<body>
+
+  <div class="header">
+    <p class="name">Mohammad Arham</p>
+    <p class="role-line">Python Backend Engineer &middot; Data Engineering &middot; Cloud &amp; DevOps</p>
+    <p class="contact-line">
+      mohdarham94@gmail.com &nbsp;&bull;&nbsp; +91 9557385029 &nbsp;&bull;&nbsp; Gurugram, Haryana &nbsp;&bull;&nbsp;
+      <a href="https://www.linkedin.com/in/mohammad-arham-4ab292248">LinkedIn</a> &nbsp;&bull;&nbsp;
+      <a href="https://github.com/MohdArham">GitHub</a> &nbsp;&bull;&nbsp;
+      <a href="https://portfolio.mohdarham.in/">Portfolio</a>
+    </p>
+  </div>
+  <hr class="header-rule">
+
+  <h2 class="section">PROFESSIONAL SUMMARY</h2>
+  <div class="rule"></div>
+  <p class="summary">
+    Results-driven Python Backend Engineer with 2 years 3 months of experience architecting scalable, cloud-native backend
+    systems, high-performance REST APIs, and automated data pipelines. Proficient in FastAPI, Flask, PostgreSQL,
+    AWS (EC2, S3, Lambda, Athena, Redshift), and Apache Airflow. Experienced with LLM integration, AI-assisted
+    development, and GenAI tooling. Expertise in microservices, ETL/ELT pipelines, ERP customization (Odoo), Docker,
+    and CI/CD automation. Delivered 60% database size reduction, cut data latency to 15-minute intervals, and improved
+    pipeline observability by 55%. Passionate about clean code, API security, and scalable system design.
+  </p>
+
+  <h2 class="section">TECHNICAL SKILLS</h2>
+  <div class="rule"></div>
+  <p class="skills-row"><span class="label">Languages:</span> Python, SQL, JavaScript</p>
+  <p class="skills-row"><span class="label">Frameworks:</span> FastAPI, Flask, Django REST Framework, SQLAlchemy, Pydantic v2, Odoo ORM, Leaflet.js</p>
+  <p class="skills-row"><span class="label">Cloud &amp; DevOps:</span> AWS (EC2, S3, Lambda, SNS, SQS, Secrets Manager, Athena, Redshift), Google Cloud (Pub/Sub, Cloud Run, Cloud Functions), Firebase Cloud Messaging (FCM), Docker, Jenkins, Nginx, Certbot, CI/CD</p>
+  <p class="skills-row"><span class="label">Databases:</span> PostgreSQL, MySQL, Amazon Redshift, Redis, SQLite</p>
+  <p class="skills-row"><span class="label">Data &amp; Pipelines:</span> Apache Airflow, ETL/ELT, Incremental Sync, Data Ingestion, Task Scheduling, AWS Glue, Google BigQuery</p>
+  <p class="skills-row"><span class="label">API &amp; Security:</span> REST APIs, JWT, OAuth 2.0, RBAC, Rate Limiting, HMAC Request Signing, SSL/TLS, CORS, HTTPS, 2FA</p>
+  <p class="skills-row"><span class="label">Architecture:</span> Microservices, Async APIs, Event-Driven Design, System Design, DB Query Optimization, Caching (Redis), Distributed Systems, DSA</p>
+  <p class="skills-row"><span class="label">Tools:</span> Git, GitHub, Linux, Postman, Swagger/OpenAPI, VS Code</p>
+
+  <h2 class="section">WORK EXPERIENCE</h2>
+  <div class="rule"></div>
+  <div class="job-head">
+    <span class="job-title">Binary Semantics Ltd | Associate Software Developer</span>
+    <span class="job-dates">Aug 2024 &ndash; Present</span>
+  </div>
+  <p class="job-sub">Full-time &middot; Gurugram, India &middot; Python, FastAPI, Flask, PostgreSQL, Apache Airflow, AWS, Docker, Odoo</p>
+  <ul class="bullets">
+    <li><b>Backend &amp; API Development:</b> Designed and deployed scalable backend services using Flask and FastAPI with PostgreSQL; implemented JWT authentication, RBAC, OAuth 2.0, and API rate limiting to ensure secure, high-performance RESTful endpoints consumed by analytics platforms.</li>
+    <li><b>Data Engineering &amp; ETL:</b> Architected a config-driven, incremental ETL pipeline using Python and Apache Airflow to replicate Odoo PostgreSQL data to Amazon Athena and Redshift; reduced data latency from daily batch loads to near real-time 15-minute intervals, enabling BI dashboard freshness for executive reporting.</li>
+    <li><b>Cloud Infrastructure &amp; Optimization:</b> Migrated binary file storage from PostgreSQL to AWS S3, shrinking database size by ~60% and significantly improving query response times; deployed all services on EC2 behind Nginx with SSL via Certbot and custom domain routing.</li>
+    <li><b>ERP Customization (Odoo):</b> Built and extended Odoo modules using Python ORM; automated background job scheduling with Airflow DAGs and improved ERP workflow reliability, reducing manual intervention and response times for core business processes.</li>
+    <li><b>Third-Party &amp; Real-Time Integrations:</b> Integrated ULIP, PAN, and DL verification APIs for KYC and finance compliance; implemented Google Maps API for real-time FASTag vehicle tracking in the logistics module, improving operational visibility.</li>
+    <li><b>Real-Time GPS Tracking &amp; Notifications:</b> Built an event-driven GPS pipeline (Cloud Run &rarr; Pub/Sub &rarr; Cloud Function &rarr; BigQuery) feeding a live Leaflet map in Odoo and a Flask customer map, with FCM push via AWS SNS, per-request HMAC-signed endpoints, and production tuning that cut page load from 1.5s to under 15ms (~240x) on long routes.</li>
+    <li><b>DevOps &amp; CI/CD:</b> Containerized all backend services with Docker; built Jenkins CI/CD pipelines for automated testing and zero-downtime deployments; managed secrets via AWS Secrets Manager; automated database dump workflows via Airflow with AWS SNS failure alerts.</li>
+    <li><b>AI &amp; Chatbot Integration:</b> Integrated a Rasa NLU-powered chatbot with core backend APIs via REST webhooks; mapped user intents to business logic actions, reducing manual support volume and accelerating query resolution time.</li>
+  </ul>
+
+  <h2 class="section">PROJECTS</h2>
+  <div class="rule"></div>
+
+  <div class="project">
+    <p class="project-title">Real-Time GPS Live Tracking System</p>
+    <p class="project-tech">Python &middot; Odoo &middot; GCP (Pub/Sub, Cloud Run, Cloud Functions) &middot; BigQuery &middot; Flask &middot; Leaflet.js</p>
+    <ul class="bullets">
+      <li>Designed an event-driven telemetry pipeline (Cloud Run &rarr; Pub/Sub &rarr; Cloud Function &rarr; BigQuery) that keeps Odoo's PostgreSQL free of high-frequency GPS writes, triggered by an FCM push via AWS SNS when a trip starts.</li>
+      <li>Built a live "Live Tracking GPS" tab in Odoo (Leaflet.js, speed-colored routes) plus a Flask customer map on the same data; HMAC-signed every endpoint and tuned rendering for production scale &mdash; 1.5s&rarr;15ms page load (~240x) at under $5/month for 100 vehicles.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <p class="project-title">Inlog Analytics Dashboard &mdash; Enterprise BI Platform</p>
+    <p class="project-tech">Flask &middot; PostgreSQL &middot; Raw SQL &middot; CanvasJS &middot; JavaScript &middot; REST APIs &middot; Docker &middot; AWS EC2 &middot; RBAC</p>
+    <ul class="bullets">
+      <li>Engineered a multi-module Flask backend serving RESTful APIs to a dynamic frontend; implemented a session-based filtering engine for real-time data segmentation across 5 business units (Sales, Marketing, HR, Logistics, Helpdesk) with RBAC-enforced role-specific access.</li>
+      <li>Authored and optimised complex PostgreSQL queries with CTEs, window functions, and aggregations to transform raw Odoo ERP data into drilldown KPIs and trend benchmarks; deployed on AWS EC2 with Docker behind Nginx.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <p class="project-title">FastAPI Microservice &mdash; Real-Time Analytics API</p>
+    <p class="project-tech">FastAPI &middot; Async Python &middot; Pydantic v2 &middot; PostgreSQL &middot; AWS EC2 &middot; Nginx &middot; Docker</p>
+    <ul class="bullets">
+      <li>Engineered a high-throughput async FastAPI microservice powering real-time analytics dashboards; leveraged Pydantic v2 schema validation, PostgreSQL connection pooling, and optimized indexed queries to achieve sub-50ms p95 response times.</li>
+      <li>Deployed behind Nginx on AWS EC2 with HTTPS and health-check endpoints; reduced average database query time by ~40% through selective indexing and query plan analysis.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <p class="project-title">Config-Driven ETL Pipeline &mdash; Apache Airflow &amp; AWS Athena</p>
+    <p class="project-tech">Python &middot; Apache Airflow &middot; AWS Athena &middot; Redshift &middot; PostgreSQL &middot; AWS SNS</p>
+    <ul class="bullets">
+      <li>Designed a modular, YAML-config-driven ETL framework with Airflow DAGs supporting incremental sync, full backfill, and automatic schema evolution for upstream Odoo data into AWS Athena and Redshift.</li>
+      <li>Added SLA breach alerting via AWS SNS and Airflow callbacks; improved data-team incident response time by ~60% &mdash; pipeline now serves as the primary data source for 3 internal BI dashboards.</li>
+    </ul>
+  </div>
+
+  <h2 class="section">EDUCATION</h2>
+  <div class="rule"></div>
+  <div class="edu-head">
+    <span class="edu-title">Jamia Hamdard University &mdash; B.Tech in Computer Science</span>
+    <span class="edu-dates">2020 &ndash; 2024 | CGPA: 8.19 / 10.0</span>
+  </div>
+  <p class="edu-sub">New Delhi, India &middot; Relevant: Data Structures &amp; Algorithms, Database Management, Operating Systems, Software Engineering, Computer Networks</p>
+
+  <h2 class="section">CORE COMPETENCIES &amp; KEYWORDS</h2>
+  <div class="rule"></div>
+  <div class="keywords-box">
+    Python &bull; Backend Development &bull; REST API &bull; FastAPI &bull; Flask &bull; Microservices &bull; Cloud Computing &bull; AWS &bull; Google Cloud Platform (Pub/Sub, Cloud Run, Cloud Functions) &bull; Docker &bull; CI/CD &bull;
+    Jenkins &bull; DevOps &bull; Data Engineering &bull; ETL Pipeline &bull; Apache Airflow &bull; Google BigQuery &bull; PostgreSQL &bull; MySQL &bull; Amazon
+    Redshift &bull; Amazon Athena &bull; S3 &bull; EC2 &bull; Lambda &bull; JWT &amp; HMAC Authentication &bull; LLM Integration &bull; OAuth 2.0 &bull; RBAC &bull; API Security &bull;
+    System Design &bull; Database Optimization &bull; Async Python &bull; SQLAlchemy &bull; Pydantic v2 &bull; Odoo ERP &bull; Git &bull; Linux &bull; Nginx &bull; AI
+    Integration &bull; NLP &bull; Distributed Systems &bull; Real-Time Analytics &bull; GPS Tracking &bull; Leaflet.js &bull; Push Notifications &bull; Firebase
+    Cloud Messaging &bull; Agile &bull; Scrum
+  </div>
+
+</body>
+</html>

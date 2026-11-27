@@ -1,3 +1,36 @@
+/*=============== EXPERIENCE DURATION (dynamic) ===============*/
+function getExperienceDuration(startDate, today = new Date()) {
+  let years = today.getFullYear() - startDate.getFullYear();
+  let months = today.getMonth() - startDate.getMonth();
+
+  // Don't count the current month as complete until the start-day anniversary
+  // for it has actually passed (e.g. started on the 22nd: the 24th of the
+  // following month is still only 1 full month in, not 2).
+  if (today.getDate() < startDate.getDate()) {
+    months -= 1;
+  }
+  if (months < 0) {
+    years -= 1;
+    months += 12;
+  }
+  return { years, months };
+}
+
+function formatExperienceDuration({ years, months }) {
+  const yearPart = years > 0 ? `${years} ${years === 1 ? "Year" : "Years"}` : "";
+  const monthPart = months > 0 ? `${months} ${months === 1 ? "Month" : "Months"}` : "";
+  return [yearPart, monthPart].filter(Boolean).join(" ") || "0 Months";
+}
+
+const EXPERIENCE_START_DATE = new Date(2024, 7, 22); // Aug 22, 2024 — Binary Semantics Ltd start date
+const experienceLabel = formatExperienceDuration(getExperienceDuration(EXPERIENCE_START_DATE));
+
+const experienceBadge = document.getElementById("experience-badge");
+if (experienceBadge) experienceBadge.textContent = experienceLabel;
+
+const experienceInline = document.getElementById("experience-inline");
+if (experienceInline) experienceInline.textContent = experienceLabel.toLowerCase();
+
 /*=============== CHANGE BACKGROUND HEADER ===============*/
 function scrollHeader() {
   const header = document.getElementById("header");
@@ -18,12 +51,22 @@ function getFocusableElements(modal) {
   );
 }
 
+function setBackgroundInert(isInert) {
+  // Modals are moved to document.body below, so these are its only other
+  // landmark children — hiding them keeps a screen reader's virtual cursor
+  // from wandering into page content while a modal dialog is open.
+  document.querySelectorAll("body > header, body > main, body > footer").forEach((el) => {
+    el.inert = isInert;
+  });
+}
+
 function closeAllModals() {
   activeModals.forEach((modal) => {
     modal.classList.remove("active-modal");
   });
   activeModals.length = 0;
   document.body.style.overflow = "";
+  setBackgroundInert(false);
 
   lastFocusedElement?.focus();
   lastFocusedElement = null;
@@ -45,6 +88,7 @@ modalTriggers.forEach((trigger) => {
     lastFocusedElement = trigger;
     modal.classList.add("active-modal");
     document.body.style.overflow = "hidden";
+    setBackgroundInert(true);
     if (!activeModals.includes(modal)) {
       activeModals.push(modal);
     }
@@ -101,8 +145,10 @@ const workCards = document.querySelectorAll(".work__card");
 function activeWork(workLink) {
   workLinks.forEach((wl) => {
     wl.classList.remove("active-work");
+    wl.setAttribute("aria-pressed", "false");
   });
   workLink.classList.add("active-work");
+  workLink.setAttribute("aria-pressed", "true");
 }
 
 workLinks.forEach((wl) => {
@@ -128,6 +174,9 @@ let swiperTestimonial = new Swiper(".testimonial__container", {
   spaceBetween: 24,
   loop: false, // Disabled loop since we only have 2 cards to avoid layout glitching
   grabCursor: true,
+  keyboard: {
+    enabled: true,
+  },
 
   pagination: {
     el: ".swiper-pagination",
